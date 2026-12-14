@@ -31,7 +31,7 @@
 
 ## Contact
 
-- Telegram bot: [@ai_sekretar24bot](https://t.me/ai_sekretar24bot)
+- Telegram: [@shaerware](https://t.me/shaerware)
 - GitHub: [github.com/ShaerWare](https://github.com/ShaerWare)
 - Kwork (top-rated profile): [kwork.ru/user/senior-php-developer](https://kwork.ru/user/senior-php-developer)
 - X / Twitter: [@shaerware](https://x.com/shaerware)
