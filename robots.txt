@@ -20,4 +20,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://shaerware.github.io/sitemap.xml
+Sitemap: https://shaerware.ru/sitemap.xml

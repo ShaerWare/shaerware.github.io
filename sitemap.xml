@@ -1,75 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://shaerware.github.io/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <loc>https://shaerware.ru/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.github.io/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.ru/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.ru/"/>
   </url>
   <url>
-    <loc>https://shaerware.github.io/how-we-work/</loc>
-    <lastmod>2026-05-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.github.io/how-we-work/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.github.io/ru/how-we-work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.github.io/"/>
-  </url>
-  <url>
-    <loc>https://shaerware.github.io/privacy-policy/</loc>
-    <lastmod>2026-05-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.github.io/privacy-policy/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.github.io/ru/privacy-policy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.github.io/"/>
-  </url>
-  <url>
-    <loc>https://shaerware.github.io/projects/</loc>
-    <lastmod>2026-05-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.github.io/projects/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.github.io/ru/proekty/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.github.io/"/>
-  </url>
-  <url>
-    <loc>https://shaerware.github.io/ru/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <loc>https://shaerware.ru/en/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.github.io/ru/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.ru/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.ru/"/>
   </url>
   <url>
-    <loc>https://shaerware.github.io/ru/how-we-work/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <loc>https://shaerware.ru/how-we-work/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.github.io/ru/how-we-work/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.github.io/how-we-work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.ru/how-we-work/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.ru/en/how-we-work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.ru/how-we-work/"/>
   </url>
   <url>
-    <loc>https://shaerware.github.io/ru/privacy-policy/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <loc>https://shaerware.ru/en/how-we-work/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.ru/how-we-work/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.ru/en/how-we-work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.ru/how-we-work/"/>
+  </url>
+  <url>
+    <loc>https://shaerware.ru/proekty/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.ru/proekty/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.ru/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.ru/proekty/"/>
+  </url>
+  <url>
+    <loc>https://shaerware.ru/en/projects/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.ru/proekty/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.ru/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.ru/proekty/"/>
+  </url>
+  <url>
+    <loc>https://shaerware.ru/privacy-policy/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.github.io/ru/privacy-policy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.github.io/privacy-policy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.ru/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.ru/en/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.ru/privacy-policy/"/>
   </url>
   <url>
-    <loc>https://shaerware.github.io/ru/proekty/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <loc>https://shaerware.ru/en/privacy-policy/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.github.io/ru/proekty/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.github.io/projects/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.github.io/"/>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shaerware.ru/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shaerware.ru/en/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shaerware.ru/privacy-policy/"/>
   </url>
 </urlset>

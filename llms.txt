@@ -20,14 +20,14 @@
 
 ## Key pages
 
-- [Home (EN)](https://shaerware.github.io/): main landing
-- [Главная (RU)](https://shaerware.github.io/ru/): main landing, Russian
-- [How we work (EN)](https://shaerware.github.io/how-we-work/): development process
-- [Как я работаю (RU)](https://shaerware.github.io/ru/how-we-work/): development process, Russian
-- [Projects (EN)](https://shaerware.github.io/projects/): portfolio
-- [Портфолио (RU)](https://shaerware.github.io/ru/proekty/): portfolio, Russian
-- [Privacy policy (EN)](https://shaerware.github.io/privacy-policy/)
-- [Политика конфиденциальности (RU)](https://shaerware.github.io/ru/privacy-policy/)
+- [Home (EN)](https://shaerware.ru/en/): main landing
+- [Главная (RU)](https://shaerware.ru/): main landing, Russian
+- [How we work (EN)](https://shaerware.ru/en/how-we-work/): development process
+- [Как я работаю (RU)](https://shaerware.ru/how-we-work/): development process, Russian
+- [Projects (EN)](https://shaerware.ru/en/projects/): portfolio
+- [Портфолио (RU)](https://shaerware.ru/proekty/): portfolio, Russian
+- [Privacy policy (EN)](https://shaerware.ru/en/privacy-policy/)
+- [Политика конфиденциальности (RU)](https://shaerware.ru/privacy-policy/)
 
 ## Contact
 
